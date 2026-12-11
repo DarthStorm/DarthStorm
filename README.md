@@ -32,7 +32,7 @@ maker of things. not useful things, just things. may be useful.
 
 [**PowerPoint Macros**](https://github.com/DarthStorm/powerpoint-macros) and [**cas**](https://github.com/DarthStorm/cas) — One of my Year 12 [CAS Experiences](https://ibo.org/programmes/diploma-programme/curriculum/dp-core/creativity-activity-and-service/). Fun to make, not so fun to reflect on. The former contains just the VBA macros that I've created and used, while the latter also contains the exact presentation I used for you to take inspiration from.
 
-[**Find and Replace**](https://github.com/DarthStorm/find-and-replace) — A mod for Geometry Dash that implements Find and Replace in the editor. Finally, time to replace all your blue and yello gravirty portals with green ones. (*no but seriously why do some of you use them outside of anti-cheese*)
+[**Find and Replace**](https://github.com/DarthStorm/find-and-replace) — A mod for Geometry Dash that implements Find and Replace in the editor. Finally, time to replace all your blue and yellow gravity portals with green ones. (*no but seriously why do some of you use them outside of anti-cheese*)
 
 [**FocusZone**](https://github.com/DarthStorm/FocusZone) — Another Pomodoro timer clone which *some of you* need.
 
@@ -54,9 +54,9 @@ If you want to connect, add me on Discord (my username is `darthstorm_rkce`) and
 
 `[wonderhoy!](https://github.com/DarthStorm/DarthStorm/blob/main/README.md)`
 
-If you cannot handle the wonderhoy, feel free to text me anything, but embed the link in there so I know you came from my github. Or just tell me directly. Or not — I have no way to force you to text people a certain way, and you *should* know that. 
+If you cannot handle the wonderhoy, feel free to text me anything, but embed the link in there so I know you came from my GitHub. Or just tell me directly. Or not — I have no way to force you to text people a certain way, and you *should* know that. 
 
-In fact, with governments and corporations worldwide heightening user tracking and implementing ridiculous verification checks, I reccomend that you do your best to decouple your online persona from reality. I have failed to do that multiple times (*hopefully you don't notice!*), and so I strongly recommend others to ensure their online and IRL identites stay seperated.
+In fact, with governments and corporations worldwide heightening user tracking and implementing ridiculous verification checks, I recommend that you do your best to decouple your online persona from reality. I have failed to do that multiple times (*hopefully you don't notice!*), and so I strongly recommend others to ensure their online and IRL identities stay separated.
 
 Or not, I can't tell you what to do. No one should.
 
