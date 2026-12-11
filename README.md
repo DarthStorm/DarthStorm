@@ -39,9 +39,6 @@ maker of things. not useful things, just things. may be useful.
 [**The Enemies Think**](https://github.com/DarthStorm/the-enemies-think) — A top-down run-and-gun game, built with pure JS — no engines, just `<canvas>` magic. Play [here](https://darthstorm.github.io/the-enemies-think/index.html)!
 
 ---
-Tech Stack
-
----
 ## Github Stats
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=DarthStorm&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=DarthStorm&include_all_commits=true&theme=dark_github)
 
